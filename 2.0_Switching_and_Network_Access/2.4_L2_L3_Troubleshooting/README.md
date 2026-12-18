@@ -7,3 +7,4 @@ Domein: [Switching and Network Access](../) (25% van het examen)
 | Lab | Titel | Packet Tracer | Opdracht |
 |---|---|---|---|
 | 2.4.1 | De gereedschapskist | [2.4.1_de_gereedschapskist.pkt](2.4.1_De_gereedschapskist/2.4.1_de_gereedschapskist.pkt) | [opdracht.md](2.4.1_De_gereedschapskist/opdracht.md) |
+| 2.4.2 | Wisselende klachten op de tweede verdieping | [2.4.2_wisselende_klachten_op_de_tweede_verdieping.pkt](2.4.2_Wisselende_klachten_op_de_tweede_verdieping/2.4.2_wisselende_klachten_op_de_tweede_verdieping.pkt) | [opdracht.md](2.4.2_Wisselende_klachten_op_de_tweede_verdieping/opdracht.md) |
